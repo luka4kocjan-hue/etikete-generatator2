@@ -1,0 +1,1 @@
+# etikete-generatator2
